@@ -1,6 +1,13 @@
 {
-  "aggiornato": "2026-11-27",
+  "aggiornato": "2026-11-28",
   "voci": [
+    {
+      "data": "2026-11-28",
+      "tipo": "Notizia",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 19 novembre 2026",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06198/SG"
+    },
     {
       "data": "2026-11-27",
       "tipo": "Notizia",
@@ -343,13 +350,6 @@
       "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 28 agosto 2026, n.154",
       "fonte": "Gazzetta Ufficiale - Serie Generale",
       "url": "http://www.gazzettaufficiale.it/eli/id/2026/10/26/26A05664/SG"
-    },
-    {
-      "data": "2026-10-26",
-      "tipo": "Notizia",
-      "titolo": "Dichiarazione del Presidente del Consiglio, Giorgia Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/dichiarazione-del-presidente-del-consiglio-giorgia-meloni/32939"
     }
   ]
 }
