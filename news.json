@@ -1,6 +1,13 @@
 {
-  "aggiornato": "2026-11-30",
+  "aggiornato": "2026-12-02",
   "voci": [
+    {
+      "data": "2026-12-01",
+      "tipo": "Notizia",
+      "titolo": "Attacchi contro i luoghi di culto cristiani in Cisgiordania, nota di Palazzo Chigi",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/attacchi-contro-i-luoghi-di-culto-cristiani-cisgiordania-nota-di-palazzo-chigi/33224"
+    },
     {
       "data": "2026-11-30",
       "tipo": "Notizia",
@@ -28,6 +35,13 @@
       "titolo": "PNRR, via libera all’ultima rata da 28,4 miliardi",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/articolo/pnrr-libera-all-ultima-rata-da-284-miliardi-l-italia-centra-tutti-gli-obiettivi-e-incassa"
+    },
+    {
+      "data": "2026-11-30",
+      "tipo": "Notizia",
+      "titolo": "CELEX:32026L2653: Council Directive (EU) 2026/2653 of 30 November 2026 amending Directive 2006/112/EC as regards the extension of the application period of the optional reverse charge mechanism in rel",
+      "fonte": "EUR-Lex - Legislazione Parlamento e Consiglio",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2653"
     },
     {
       "data": "2026-11-28",
@@ -336,20 +350,6 @@
       "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - DECRETO 31 agosto 2026",
       "fonte": "Gazzetta Ufficiale - Serie Generale",
       "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/02/26A05717/SG"
-    },
-    {
-      "data": "2026-10-30",
-      "tipo": "Notizia",
-      "titolo": "President Meloni pays tribute to the victims of the aviation accident in Bosnia and Herzegovina",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/node/32993"
-    },
-    {
-      "data": "2026-10-30",
-      "tipo": "Notizia",
-      "titolo": "President Meloni’s introduction at the press conference following Council of Ministers meeting no. 195",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/node/32991"
     }
   ]
 }
