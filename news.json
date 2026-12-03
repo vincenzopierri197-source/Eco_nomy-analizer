@@ -1,6 +1,27 @@
 {
-  "aggiornato": "2026-12-02",
+  "aggiornato": "2026-12-03",
   "voci": [
+    {
+      "data": "2026-12-02",
+      "tipo": "Notizia",
+      "titolo": "Convocazione del Consiglio dei Ministri n. 201",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-201/33231"
+    },
+    {
+      "data": "2026-12-02",
+      "tipo": "Notizia",
+      "titolo": "Assemblea nazionale di Confapi, il messaggio del Presidente Meloni",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/assemblea-nazionale-di-confapi-il-messaggio-del-presidente-meloni/33230"
+    },
+    {
+      "data": "2026-12-02",
+      "tipo": "Notizia",
+      "titolo": "President Meloni’s press statement with Federal Chancellor Merz",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/node/33228"
+    },
     {
       "data": "2026-12-01",
       "tipo": "Notizia",
@@ -329,27 +350,6 @@
       "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 ottobre 2026",
       "fonte": "Gazzetta Ufficiale - Serie Generale",
       "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/03/26A05736/SG"
-    },
-    {
-      "data": "2026-11-02",
-      "tipo": "Notizia",
-      "titolo": "Dichiarazione congiunta sul rafforzamento della cooperazione spaziale tra Italia e Germania",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/dichiarazione-congiunta-sul-rafforzamento-della-cooperazione-spaziale-tra-italia-e-germania"
-    },
-    {
-      "data": "2026-11-02",
-      "tipo": "Notizia",
-      "titolo": "Operazione della Polizia di Stato contro la criminalità giovanile, dichiarazione del Presidente Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/operazione-della-polizia-di-stato-contro-la-criminalit-giovanile-dichiarazione-del"
-    },
-    {
-      "data": "2026-11-02",
-      "tipo": "Notizia",
-      "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - DECRETO 31 agosto 2026",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/02/26A05717/SG"
     }
   ]
 }
