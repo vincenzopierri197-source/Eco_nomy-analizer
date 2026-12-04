@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-03",
+  "aggiornato": "2026-12-04",
   "voci": [
+    {
+      "data": "2026-12-03",
+      "tipo": "Notizia",
+      "titolo": "Comunicato stampa del Consiglio dei Ministri n. 201",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-201/33238"
+    },
+    {
+      "data": "2026-12-03",
+      "tipo": "Notizia",
+      "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - COMUNICATO",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06294/SG"
+    },
     {
       "data": "2026-12-02",
       "tipo": "Notizia",
@@ -336,20 +350,6 @@
       "titolo": "President Meloni pays tribute to the victims of the helicopter crash in Bosnia and Herzegovina",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/node/33005"
-    },
-    {
-      "data": "2026-11-03",
-      "tipo": "Notizia",
-      "titolo": "CELEX:32026D2482: Council Implementing Decision (EU) 2026/2482 of 29 October 2026 amending Implementing Decision (EU) 2018/485 as regards an extension of the authorisation for Denmark to apply a speci",
-      "fonte": "EUR-Lex - Legislazione Parlamento e Consiglio",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2482"
-    },
-    {
-      "data": "2026-11-03",
-      "tipo": "Notizia",
-      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 ottobre 2026",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/03/26A05736/SG"
     }
   ]
 }
