@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-04",
+  "aggiornato": "2026-12-07",
   "voci": [
+    {
+      "data": "2026-12-07",
+      "tipo": "Notizia",
+      "titolo": "DECRETO LEGISLATIVO 18 novembre 2026, n.227",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/07/26G00245/SG"
+    },
+    {
+      "data": "2026-12-07",
+      "tipo": "Notizia",
+      "titolo": "DELIBERA DEL CONSIGLIO DEI MINISTRI 25 novembre 2026",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06418/SG"
+    },
     {
       "data": "2026-12-03",
       "tipo": "Notizia",
@@ -336,20 +350,6 @@
       "titolo": "Intesa raggiunta su Electrolux, dichiarazione del Presidente Meloni",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/articolo/intesa-raggiunta-su-electrolux-dichiarazione-del-presidente-meloni/33031"
-    },
-    {
-      "data": "2026-11-03",
-      "tipo": "Notizia",
-      "titolo": "Attacchi hacker in Europa ai sistemi di refrigerazione commerciale, nota di Palazzo Chigi",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/attacchi-hacker-europa-ad-alcuni-sistemi-di-refrigerazione-commerciale-nota-di-palazzo"
-    },
-    {
-      "data": "2026-11-03",
-      "tipo": "Notizia",
-      "titolo": "President Meloni pays tribute to the victims of the helicopter crash in Bosnia and Herzegovina",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/node/33005"
     }
   ]
 }
