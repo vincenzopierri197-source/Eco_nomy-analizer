@@ -1,6 +1,13 @@
 {
-  "aggiornato": "2026-12-07",
+  "aggiornato": "2026-12-09",
   "voci": [
+    {
+      "data": "2026-12-08",
+      "tipo": "Notizia",
+      "titolo": "Sviluppo del primo modulo abitativo pressurizzato sulla Luna, dichiarazione del Presidente Meloni",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/sviluppo-del-primo-modulo-abitativo-pressurizzato-sulla-luna-dichiarazione-del-presidente"
+    },
     {
       "data": "2026-12-07",
       "tipo": "Notizia",
@@ -343,13 +350,6 @@
       "titolo": "CELEX:32026D2495: Council Implementing Decision (EU) 2026/2495 of 29 October 2026 amending Implementing Decision (EU) 2024/1641 as regards an extension of the authorisation for Romania to apply specia",
       "fonte": "EUR-Lex - Legislazione Parlamento e Consiglio",
       "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2495"
-    },
-    {
-      "data": "2026-11-04",
-      "tipo": "Notizia",
-      "titolo": "Intesa raggiunta su Electrolux, dichiarazione del Presidente Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/intesa-raggiunta-su-electrolux-dichiarazione-del-presidente-meloni/33031"
     }
   ]
 }
