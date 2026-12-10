@@ -1,6 +1,27 @@
 {
-  "aggiornato": "2026-12-09",
+  "aggiornato": "2026-12-10",
   "voci": [
+    {
+      "data": "2026-12-10",
+      "tipo": "Notizia",
+      "titolo": "MINISTERO DEGLI AFFARI ESTERI E DELLA COOPERAZIONE INTERNAZIONALE - COMUNICATO",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/10/26A06438/SG"
+    },
+    {
+      "data": "2026-12-10",
+      "tipo": "Notizia",
+      "titolo": "CONSIGLIO DI PRESIDENZA DELLA GIUSTIZIA TRIBUTARIA - DELIBERA 24 novembre 2026",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/10/26A06422/SG"
+    },
+    {
+      "data": "2026-12-10",
+      "tipo": "Notizia",
+      "titolo": "Le Comunicazioni del Presidente del Consiglio in vista del Consiglio Europeo del 17 e 18 dicembre",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/le-comunicazioni-del-presidente-del-consiglio-vista-del-consiglio-europeo-del-17-e-18"
+    },
     {
       "data": "2026-12-08",
       "tipo": "Notizia",
@@ -329,27 +350,6 @@
       "titolo": "CELEX:32026R2467: Commission Implementing Regulation (EU) 2026/2467 of 5 November 2026 on financial compensation for final consumers of fuels and on allowances surrendered for emissions not covered by",
       "fonte": "EUR-Lex - Gazzetta ufficiale UE, serie L",
       "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2467"
-    },
-    {
-      "data": "2026-11-05",
-      "tipo": "Notizia",
-      "titolo": "Comunicato stampa del Consiglio dei Ministri n. 196",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-196/33042"
-    },
-    {
-      "data": "2026-11-04",
-      "tipo": "Notizia",
-      "titolo": "Rinuncia della Svizzera al rimborso delle spese mediche dei feriti di Crans-Montana, la dichiarazione del Presidente Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/rinuncia-della-svizzera-al-rimborso-delle-spese-mediche-dei-feriti-di-crans-montana-la"
-    },
-    {
-      "data": "2026-11-04",
-      "tipo": "Notizia",
-      "titolo": "CELEX:32026D2495: Council Implementing Decision (EU) 2026/2495 of 29 October 2026 amending Implementing Decision (EU) 2024/1641 as regards an extension of the authorisation for Romania to apply specia",
-      "fonte": "EUR-Lex - Legislazione Parlamento e Consiglio",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2495"
     }
   ]
 }
