@@ -1,6 +1,34 @@
 {
-  "aggiornato": "2026-12-10",
+  "aggiornato": "2026-12-11",
   "voci": [
+    {
+      "data": "2026-12-11",
+      "tipo": "Notizia",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 27 novembre 2026",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/11/26A06427/SG"
+    },
+    {
+      "data": "2026-12-11",
+      "tipo": "Notizia",
+      "titolo": "AGENZIA DELLE ENTRATE - COMUNICATO",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/11/26A06393/SG"
+    },
+    {
+      "data": "2026-12-11",
+      "tipo": "Notizia",
+      "titolo": "Comunicato stampa del Consiglio dei Ministri n. 202",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-202/33276"
+    },
+    {
+      "data": "2026-12-11",
+      "tipo": "Notizia",
+      "titolo": "Convocazione del Consiglio dei Ministri n. 202",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-202/33273"
+    },
     {
       "data": "2026-12-10",
       "tipo": "Notizia",
@@ -21,6 +49,20 @@
       "titolo": "Le Comunicazioni del Presidente del Consiglio in vista del Consiglio Europeo del 17 e 18 dicembre",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/articolo/le-comunicazioni-del-presidente-del-consiglio-vista-del-consiglio-europeo-del-17-e-18"
+    },
+    {
+      "data": "2026-12-10",
+      "tipo": "Notizia",
+      "titolo": "CELEX:32026D2728: Council Implementing Decision (EU) 2026/2728 of 3 December 2026 amending Implementing Decision (EU) 2021/1778 authorising the Federal Republic of Germany to apply a special measure d",
+      "fonte": "EUR-Lex - Legislazione Parlamento e Consiglio",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2728"
+    },
+    {
+      "data": "2026-12-10",
+      "tipo": "Notizia",
+      "titolo": "Nuovo Governo israeliano, dichiarazione del Presidente Meloni",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/nuovo-governo-israeliano-dichiarazione-del-presidente-meloni/33269"
     },
     {
       "data": "2026-12-08",
@@ -308,48 +350,6 @@
       "titolo": "XXII edizione del Premio Giacomo Matteotti, la cerimonia di premiazione",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/media/xxii-edizione-del-premio-giacomo-matteotti-la-cerimonia-di-premiazione/33076"
-    },
-    {
-      "data": "2026-11-09",
-      "tipo": "Notizia",
-      "titolo": "Giorno della Libertà, dichiarazione del Presidente Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/giorno-della-libert-dichiarazione-del-presidente-meloni/33061"
-    },
-    {
-      "data": "2026-11-09",
-      "tipo": "Notizia",
-      "titolo": "Comunicato stampa del Consiglio dei Ministri n. 197",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-197/33070"
-    },
-    {
-      "data": "2026-11-09",
-      "tipo": "Notizia",
-      "titolo": "Decreto Bollette, dichiarazione del Presidente Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/decreto-bollette-dichiarazione-del-presidente-meloni/33069"
-    },
-    {
-      "data": "2026-11-09",
-      "tipo": "Notizia",
-      "titolo": "Consiglio dei Ministri n. 197",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-197/33065"
-    },
-    {
-      "data": "2026-11-07",
-      "tipo": "Notizia",
-      "titolo": "Dichiarazione del Presidente del Consiglio Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/dichiarazione-del-presidente-del-consiglio-meloni/33050"
-    },
-    {
-      "data": "2026-11-05",
-      "tipo": "Notizia",
-      "titolo": "CELEX:32026R2467: Commission Implementing Regulation (EU) 2026/2467 of 5 November 2026 on financial compensation for final consumers of fuels and on allowances surrendered for emissions not covered by",
-      "fonte": "EUR-Lex - Gazzetta ufficiale UE, serie L",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2467"
     }
   ]
 }
