@@ -1,6 +1,27 @@
 {
-  "aggiornato": "2026-12-11",
+  "aggiornato": "2026-12-14",
   "voci": [
+    {
+      "data": "2026-12-14",
+      "tipo": "Notizia",
+      "titolo": "Vertice G20 di Miami, incontro del Presidente Meloni con il Presidente della Repubblica di Corea",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-incontro-del-presidente-meloni-con-il-presidente-della-repubblica-di"
+    },
+    {
+      "data": "2026-12-14",
+      "tipo": "Notizia",
+      "titolo": "President Meloni’s address at the first G20 plenary session in Miami",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/node/33288"
+    },
+    {
+      "data": "2026-12-14",
+      "tipo": "Notizia",
+      "titolo": "Vertice G20 di Miami, intervento del Presidente Meloni alla Prima Sessione Plenaria",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-intervento-del-presidente-meloni-alla-prima-sessione-plenaria/33287"
+    },
     {
       "data": "2026-12-11",
       "tipo": "Notizia",
@@ -329,27 +350,6 @@
       "titolo": "LEGGE 29 ottobre 2026, n.204",
       "fonte": "Gazzetta Ufficiale - Serie Generale",
       "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00220/SG"
-    },
-    {
-      "data": "2026-11-11",
-      "tipo": "Notizia",
-      "titolo": "AGENZIA DELLE ENTRATE - PROVVEDIMENTO 3 novembre 2026",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26A05859/SG"
-    },
-    {
-      "data": "2026-11-10",
-      "tipo": "Notizia",
-      "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 3 novembre 2026",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/10/26A05968/SG"
-    },
-    {
-      "data": "2026-11-10",
-      "tipo": "Notizia",
-      "titolo": "XXII edizione del Premio Giacomo Matteotti, la cerimonia di premiazione",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/media/xxii-edizione-del-premio-giacomo-matteotti-la-cerimonia-di-premiazione/33076"
     }
   ]
 }
