@@ -2,6 +2,20 @@
   "aggiornato": "2026-12-16",
   "voci": [
     {
+      "data": "2026-12-16",
+      "tipo": "Notizia",
+      "titolo": "President Meloni’s address to the Chamber of Deputies ahead of the European Council meeting of 17-18 December",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/node/33304"
+    },
+    {
+      "data": "2026-12-16",
+      "tipo": "Notizia",
+      "titolo": "Vertice G20 di Miami, conferenza stampa del Presidente Meloni",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-conferenza-stampa-del-presidente-meloni/33302"
+    },
+    {
       "data": "2026-12-15",
       "tipo": "Notizia",
       "titolo": "Vertice G20 di Miami, l'intervento del Presidente Meloni alla Seconda Sessione Plenaria",
@@ -336,20 +350,6 @@
       "titolo": "CELEX:32026R1979: Commission Delegated Regulation (EU) 2026/1979 of 8 September 2026 amending Regulation (EU) No 965/2012 as regards the flight and duty time limitations and rest requirements for air",
       "fonte": "EUR-Lex - Gazzetta ufficiale UE, serie L",
       "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R1979"
-    },
-    {
-      "data": "2026-11-12",
-      "tipo": "Notizia",
-      "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 2 novembre 2026",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/12/26A05875/SG"
-    },
-    {
-      "data": "2026-11-12",
-      "tipo": "Notizia",
-      "titolo": "Riunione della Coalizione europea contro le droghe",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/riunione-della-coalizione-europea-contro-le-droghe/33102"
     }
   ]
 }
