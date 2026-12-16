@@ -1,6 +1,13 @@
 {
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-16",
   "voci": [
+    {
+      "data": "2026-12-15",
+      "tipo": "Notizia",
+      "titolo": "Vertice G20 di Miami, l'intervento del Presidente Meloni alla Seconda Sessione Plenaria",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-lintervento-del-presidente-meloni-alla-seconda-sessione-plenaria/33300"
+    },
     {
       "data": "2026-12-14",
       "tipo": "Notizia",
@@ -343,13 +350,6 @@
       "titolo": "Riunione della Coalizione europea contro le droghe",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/articolo/riunione-della-coalizione-europea-contro-le-droghe/33102"
-    },
-    {
-      "data": "2026-11-11",
-      "tipo": "Notizia",
-      "titolo": "LEGGE 29 ottobre 2026, n.204",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/11/26G00220/SG"
     }
   ]
 }
