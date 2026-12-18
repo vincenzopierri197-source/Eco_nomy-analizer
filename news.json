@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-16",
+  "aggiornato": "2026-12-18",
   "voci": [
+    {
+      "data": "2026-12-17",
+      "tipo": "Notizia",
+      "titolo": "CELEX:32026D2794: Council Implementing Decision (EU) 2026/2794 of 10 November 2026 amending Implementing Decision (EU) 2021/512 as regards an extension of the authorisation for the United Kingdom to a",
+      "fonte": "EUR-Lex - Legislazione Parlamento e Consiglio",
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2794"
+    },
+    {
+      "data": "2026-12-17",
+      "tipo": "Notizia",
+      "titolo": "President Meloni’s press conference at the G20 Summit in Miami",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/node/33313"
+    },
     {
       "data": "2026-12-16",
       "tipo": "Notizia",
@@ -336,20 +350,6 @@
       "titolo": "Dichiarazione congiunta sul contrasto all’immigrazione irregolare",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/articolo/dichiarazione-congiunta-sul-contrasto-all-immigrazione-illegale/33107"
-    },
-    {
-      "data": "2026-11-12",
-      "tipo": "Notizia",
-      "titolo": "Lavoro, la dichiarazione del Presidente Meloni sull'intesa raggiunta tra le parti sociali",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/lavoro-la-dichiarazione-del-presidente-meloni-sullintesa-raggiunta-tra-le-parti-sociali"
-    },
-    {
-      "data": "2026-11-12",
-      "tipo": "Notizia",
-      "titolo": "CELEX:32026R1979: Commission Delegated Regulation (EU) 2026/1979 of 8 September 2026 amending Regulation (EU) No 965/2012 as regards the flight and duty time limitations and rest requirements for air",
-      "fonte": "EUR-Lex - Gazzetta ufficiale UE, serie L",
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R1979"
     }
   ]
 }
