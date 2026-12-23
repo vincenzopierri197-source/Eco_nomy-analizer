@@ -1,6 +1,13 @@
 {
-  "aggiornato": "2026-12-18",
+  "aggiornato": "2026-12-23",
   "voci": [
+    {
+      "data": "2026-12-22",
+      "tipo": "Notizia",
+      "titolo": "Comunicato stampa del Consiglio dei Ministri n. 203",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-203/33353"
+    },
     {
       "data": "2026-12-17",
       "tipo": "Notizia",
@@ -343,13 +350,6 @@
       "titolo": "Giornata mondiale e nazionale in memoria delle vittime della strada, dichiarazione del Presidente Meloni",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/articolo/giornata-mondiale-e-nazionale-memoria-delle-vittime-della-strada-dichiarazione-del"
-    },
-    {
-      "data": "2026-11-13",
-      "tipo": "Notizia",
-      "titolo": "Dichiarazione congiunta sul contrasto all’immigrazione irregolare",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/dichiarazione-congiunta-sul-contrasto-all-immigrazione-illegale/33107"
     }
   ]
 }
