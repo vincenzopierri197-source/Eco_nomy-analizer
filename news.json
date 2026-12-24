@@ -1,6 +1,13 @@
 {
-  "aggiornato": "2026-12-23",
+  "aggiornato": "2026-12-24",
   "voci": [
+    {
+      "data": "2026-12-23",
+      "tipo": "Notizia",
+      "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/23/26A06655/SG"
+    },
     {
       "data": "2026-12-22",
       "tipo": "Notizia",
@@ -343,13 +350,6 @@
       "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 17 settembre 2026, n.162",
       "fonte": "Gazzetta Ufficiale - Serie Generale",
       "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/16/26A06055/SG"
-    },
-    {
-      "data": "2026-11-15",
-      "tipo": "Notizia",
-      "titolo": "Giornata mondiale e nazionale in memoria delle vittime della strada, dichiarazione del Presidente Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/giornata-mondiale-e-nazionale-memoria-delle-vittime-della-strada-dichiarazione-del"
     }
   ]
 }
