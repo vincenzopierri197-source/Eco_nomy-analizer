@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2026-12-24",
+  "aggiornato": "2026-12-25",
   "voci": [
+    {
+      "data": "2026-12-24",
+      "tipo": "Notizia",
+      "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI DIPARTIMENTO DELLA PROTEZIONE CIVILE - DECRETO 17 dicembre 2026",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/24/26A06673/SG"
+    },
+    {
+      "data": "2026-12-24",
+      "tipo": "Notizia",
+      "titolo": "Messaggio di auguri del Presidente Meloni ai Contingenti militari italiani impegnati nei teatri operativi",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/messaggio-di-auguri-del-presidente-meloni-ai-contingenti-militari-italiani-impegnati-nei-0"
+    },
     {
       "data": "2026-12-23",
       "tipo": "Notizia",
@@ -336,20 +350,6 @@
       "titolo": "Giornata europea in memoria delle vittime degli incidenti sul lavoro, dichiarazione del Presidente Meloni",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/articolo/giornata-europea-memoria-delle-vittime-degli-incidenti-sul-lavoro-dichiarazione-del"
-    },
-    {
-      "data": "2026-11-16",
-      "tipo": "Notizia",
-      "titolo": "LEGGE 13 novembre 2026, n.209",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/16/26G00226/SG"
-    },
-    {
-      "data": "2026-11-16",
-      "tipo": "Notizia",
-      "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 17 settembre 2026, n.162",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/16/26A06055/SG"
     }
   ]
 }
