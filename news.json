@@ -1,6 +1,13 @@
 {
-  "aggiornato": "2026-12-25",
+  "aggiornato": "2026-12-29",
   "voci": [
+    {
+      "data": "2026-12-29",
+      "tipo": "Notizia",
+      "titolo": "Convocazione del Consiglio dei Ministri n. 204",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-204/33374"
+    },
     {
       "data": "2026-12-24",
       "tipo": "Notizia",
@@ -343,13 +350,6 @@
       "titolo": "Riunione del CIPESS del 17 novembre 2026",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/articolo/riunione-del-cipess-del-17-novembre-2026/33139"
-    },
-    {
-      "data": "2026-11-16",
-      "tipo": "Notizia",
-      "titolo": "Giornata europea in memoria delle vittime degli incidenti sul lavoro, dichiarazione del Presidente Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/giornata-europea-memoria-delle-vittime-degli-incidenti-sul-lavoro-dichiarazione-del"
     }
   ]
 }
