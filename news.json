@@ -1,12 +1,40 @@
 {
-  "aggiornato": "2026-12-29",
+  "aggiornato": "2026-12-30",
   "voci": [
+    {
+      "data": "2026-12-30",
+      "tipo": "Notizia",
+      "titolo": "Guardia di Finanza: President Meloni extends best wishes to General Sirico",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/node/33381"
+    },
     {
       "data": "2026-12-29",
       "tipo": "Notizia",
       "titolo": "Convocazione del Consiglio dei Ministri n. 204",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-204/33374"
+    },
+    {
+      "data": "2026-12-29",
+      "tipo": "Notizia",
+      "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 17 dicembre 2026",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06701/SG"
+    },
+    {
+      "data": "2026-12-29",
+      "tipo": "Notizia",
+      "titolo": "Guardia di Finanza, gli auguri del Presidente Meloni al Gen. Sirico",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/guardia-di-finanza-gli-auguri-del-presidente-meloni-al-gen-sirico/33380"
+    },
+    {
+      "data": "2026-12-29",
+      "tipo": "Notizia",
+      "titolo": "Comunicato stampa del Consiglio dei Ministri n. 204",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-204/33377"
     },
     {
       "data": "2026-12-24",
@@ -322,34 +350,6 @@
       "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 11 novembre 2026",
       "fonte": "Gazzetta Ufficiale - Serie Generale",
       "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/21/26A06060/SG"
-    },
-    {
-      "data": "2026-11-21",
-      "tipo": "Notizia",
-      "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 23 luglio 2026",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/21/26A05995/SG"
-    },
-    {
-      "data": "2026-11-21",
-      "tipo": "Notizia",
-      "titolo": "Dichiarazione del Presidente Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/dichiarazione-del-presidente-meloni/33168"
-    },
-    {
-      "data": "2026-11-19",
-      "tipo": "Notizia",
-      "titolo": "Estensione del modello della ZES unica, dichiarazione del Presidente Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/estensione-del-modello-della-zes-unica-dichiarazione-del-presidente-meloni/33152"
-    },
-    {
-      "data": "2026-11-17",
-      "tipo": "Notizia",
-      "titolo": "Riunione del CIPESS del 17 novembre 2026",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/riunione-del-cipess-del-17-novembre-2026/33139"
     }
   ]
 }
