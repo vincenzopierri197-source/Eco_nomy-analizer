@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-30",
+  "aggiornato": "2026-12-31",
   "voci": [
     {
       "data": "2026-12-30",
@@ -7,6 +7,20 @@
       "titolo": "Guardia di Finanza: President Meloni extends best wishes to General Sirico",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/node/33381"
+    },
+    {
+      "data": "2026-12-30",
+      "tipo": "Notizia",
+      "titolo": "DECRETO LEGISLATIVO 28 dicembre 2026, n.243",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00256/SG"
+    },
+    {
+      "data": "2026-12-30",
+      "tipo": "Notizia",
+      "titolo": "Attacchi cyber ai danni di soggetti pubblici e privati, riunione a Palazzo Chigi",
+      "fonte": "Governo italiano",
+      "url": "https://www.governo.it/it/articolo/attacchi-cyber-ai-danni-di-soggetti-pubblici-e-privati-riunione-palazzo-chigi/33382"
     },
     {
       "data": "2026-12-29",
@@ -336,20 +350,6 @@
       "titolo": "Statement by President Meloni",
       "fonte": "Governo italiano",
       "url": "https://www.governo.it/it/node/33171"
-    },
-    {
-      "data": "2026-11-23",
-      "tipo": "Notizia",
-      "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 17 novembre 2026",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/23/26A06169/SG"
-    },
-    {
-      "data": "2026-11-21",
-      "tipo": "Notizia",
-      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 11 novembre 2026",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/21/26A06060/SG"
     }
   ]
 }
