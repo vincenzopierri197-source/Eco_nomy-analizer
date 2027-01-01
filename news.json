@@ -1,6 +1,13 @@
 {
-  "aggiornato": "2026-12-31",
+  "aggiornato": "2027-01-01",
   "voci": [
+    {
+      "data": "2026-12-31",
+      "tipo": "Notizia",
+      "titolo": "ISTITUTO PER LA VIGILANZA SULLE ASSICURAZIONI - PROVVEDIMENTO 10 dicembre 2026",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06752/SG"
+    },
     {
       "data": "2026-12-30",
       "tipo": "Notizia",
@@ -343,13 +350,6 @@
       "titolo": "AUTORITA' NAZIONALE ANTICORRUZIONE - COMUNICATO",
       "fonte": "Gazzetta Ufficiale - Serie Generale",
       "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06098/SG"
-    },
-    {
-      "data": "2026-11-23",
-      "tipo": "Notizia",
-      "titolo": "Statement by President Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/node/33171"
     }
   ]
 }
