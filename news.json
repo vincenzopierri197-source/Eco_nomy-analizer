@@ -1,6 +1,20 @@
 {
-  "aggiornato": "2027-01-01",
+  "aggiornato": "2027-01-02",
   "voci": [
+    {
+      "data": "2027-01-02",
+      "tipo": "Notizia",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 3 dicembre 2026",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2027/01/02/26A06757/SG"
+    },
+    {
+      "data": "2027-01-02",
+      "tipo": "Notizia",
+      "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 22 dicembre 2026",
+      "fonte": "Gazzetta Ufficiale - Serie Generale",
+      "url": "http://www.gazzettaufficiale.it/eli/id/2027/01/02/26A06758/SG"
+    },
     {
       "data": "2026-12-31",
       "tipo": "Notizia",
@@ -336,20 +350,6 @@
       "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 13 novembre 2026",
       "fonte": "Gazzetta Ufficiale - Serie Generale",
       "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/26/26A06163/SG"
-    },
-    {
-      "data": "2026-11-25",
-      "tipo": "Notizia",
-      "titolo": "Giornata internazionale per l'eliminazione della violenza contro le donne, dichiarazione del Presidente Meloni",
-      "fonte": "Governo italiano",
-      "url": "https://www.governo.it/it/articolo/giornata-internazionale-leliminazione-della-violenza-contro-le-donne-dichiarazione-del-0"
-    },
-    {
-      "data": "2026-11-24",
-      "tipo": "Notizia",
-      "titolo": "AUTORITA' NAZIONALE ANTICORRUZIONE - COMUNICATO",
-      "fonte": "Gazzetta Ufficiale - Serie Generale",
-      "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/24/26A06098/SG"
     }
   ]
 }
